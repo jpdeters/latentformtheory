@@ -55,7 +55,7 @@ A request to publish the next essay, or the scheduled publishing task, authorize
 7. Publish to main without overwriting concurrent work, update this queue, and record the resulting URL.
 8. Verify the live essay and index after Cloudflare deploys. A successful GitHub commit does not alone confirm live deployment. Report verification limits accurately.
 
-Recurring publishing task configured: every other Wednesday morning, America/New_York, starting November 4, 2026. The task publishes to LFT and notifies Jason after live verification. Social-media posting is outside this task.
+Jason's standing authorization for automatic selection, light editorial polishing, and LFT-only publication remains active. The recurring automation was disabled on December 2, 2026 because connected Google Drive read access was unavailable in that execution; re-enable it only after Drive access is restored. Social-media posting is outside this authorization.
 
 ## Existing production content
 
