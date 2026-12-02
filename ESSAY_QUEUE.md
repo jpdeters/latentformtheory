@@ -38,6 +38,10 @@ Published [Composition Is Not Addition](https://latentformtheory.com/essays/comp
 
 Removed only the subtitle “A Treatise on Latent Form Theory” and formatted existing section headings and paragraphs. Body wording and philosophical distinctions remain intact; no new autobiographical claims or viewer demands were added. Google Docs were not modified. Reused the existing abstract composition asset from beyond-subtraction, with descriptive alt text and no claim that it documents an event in this essay. Publication date: November 18, 2026, America/New_York. Validation passed: production build generated 19 pages; checked the full essay ending, title/date, newest index entry, all eight essay images, internal links, sitemap, and duplicate scan. Cloudflare and live verification are required before notification.
 
+### December 2, 2026 run — blocked; no publication
+
+The scheduled run could not search connected Google Drive or read the essay-order plan and unpublished source documents because Google Drive actions were not available in this execution environment. The current GitHub production inventory was inspected and the existing eight essay files were confirmed; no new essay was selected, no essay content or imagery was added, and no publication was made. This is an access blocker, not evidence that the Google Docs queue is empty or that no finished essay exists. Resume source selection only after connected Google Drive read access is restored. The standing editorial and publication authorization remains unchanged.
+
 ## Publishing workflow
 
 A request to publish the next essay, or the scheduled publishing task, authorizes publication of the first suitable unpublished entry. If the queue is empty, select a finished Google Docs essay that advances the series, comparing source versions and current site content. Jason's standing authorization covers this selection and light editorial adaptation. If no sufficiently finished draft exists, notify Jason rather than inventing an essay.
@@ -55,7 +59,7 @@ Recurring publishing task configured: every other Wednesday morning, America/New
 
 ## Existing production content
 
-Inventory inspected November 18, 2026. These dates are the files' existing content dates, not independently verified deployment dates.
+Inventory inspected December 2, 2026. These dates are the files' existing content dates, not independently verified deployment dates.
 
 | Content date | Title | Slug |
 | --- | --- | --- |
