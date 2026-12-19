@@ -1,37 +1,35 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+const structuredData = [{ "@type": "ProfilePage", "@id": "https://www.latentformtheory.com/about#profile", url: "https://www.latentformtheory.com/about", mainEntity: { "@id": "https://www.latentformtheory.com/about#jason-deters" } }];
 ---
-
-<BaseLayout title="About — Latent Form Theory">
+<BaseLayout title="Jason Deters — Author of Latent Form Theory" description="Meet Jason Deters, artist, designer, author and originator of Latent Form Theory, and founder of Axiom Atelier." image="https://axiomatelier.com/images/jason-deters.jpg" structuredData={structuredData}>
   <header class="hero">
-    <p class="eyebrow">The Maker Behind the Method</p>
-
-    <h1>
-      Jason Deters
-    </h1>
-
-    <p class="lead">
-      An artist and craftsman working at the intersection of discipline, natural material, and subtractive philosophy.
-    </p>
+    <p class="eyebrow">About the author</p>
+    <h1>Jason Deters</h1>
+    <p class="lead">Artist · Designer · Author · Originator of Latent Form Theory</p>
   </header>
-
+  <img class="author-portrait" src="https://axiomatelier.com/images/jason-deters.jpg" alt="Jason Deters, artist and author of Latent Form Theory" loading="lazy" />
   <section>
     <h2>A Discipline of Attention</h2>
-    <p>
-      Latent Form Theory was not conceived in a vacuum; it was forged through over thirty years of exacting graphic design, custom printing management, and hands-on structural composition. For Jason Deters, the journey to essential subtraction has always been about understanding how a medium communicates under constraint.
-    </p>
-    <p>
-      Today, that dialogue is physical. Working individually out of his North Carolina studio, Jason designs and handcrafts high-end, minimalist furniture and objects. Rejecting the modern tendency to impose arbitrary, standardized shapes onto raw matter, his process relies on a deep listening to the physical properties of the wood. 
-    </p>
+    <p>Jason Deters is an American artist, designer, and author whose work investigates the relationship between form, material, constraint, and recognition.</p>
+    <p>He developed Latent Form Theory as a philosophical framework for understanding creation through essential subtraction. Grounded in studio practice yet extending beyond any single artistic discipline, the theory examines the nature of creativity, authorship, and the act of making.</p>
+    <p>Deters' approach draws on his experience in graphic design, custom printing, and hands-on structural composition, alongside his practice in painting, furniture, and objects.</p>
   </section>
-
   <section>
-    <h2>Honoring the Material</h2>
-    <p>
-      Whether working with the straight, quiet character of premium quarter-sawn white oak, the deep warmth of walnut, or the vivid grain of purpleheart, Jason’s pieces are defined by a quiet restraint. By finishing each piece with premium natural hardwax oils rather than heavy synthetic lacquers, the tactile warmth and physical history of the wood remain entirely legible.
-    </p>
-    <p>
-      In a world of constant accumulation, his work stands as an invitation to ask for less—allowing shadow, joinery, and the quiet beauty of natural structure to speak for themselves.
-    </p>
+    <h2>Philosophy Made Material</h2>
+    <p>Deters is the founder of Axiom Atelier, an independent studio based in High Point, North Carolina, where philosophical inquiries are tested through earth and mineral pigment paintings, object-making, and design.</p>
+    <p>Whether working with mineral pigments or hardwood, his approach emphasizes material honesty, proportion, disciplined attention, and recognition rather than imposing form.</p>
+    <p><a class="text-link" href="https://axiomatelier.com/artist/">Explore the artist and studio practice at Axiom Atelier</a></p>
+  </section>
+  <section>
+    <h2>Writing and Research</h2>
+    <p>His book, <em>Latent Form Theory: The Philosophy of Essential Subtraction</em>, explores the creative act as recognition. The wider project includes three volumes and an ongoing series of essays.</p>
+    <p><a class="text-link" href="/book">Explore the book</a> · <a class="text-link" href="/bibliography">Bibliography and citations</a> · <a class="text-link" href="/essays">Read the essays</a></p>
+    <p>Scholarly correspondence and thoughtful critique are welcomed: <a class="text-link" href="mailto:jason@axiomatelier.com">jason@axiomatelier.com</a>.</p>
   </section>
 </BaseLayout>
+<style>
+  .author-portrait { display:block; width:min(100%, 440px); height:auto; margin:0 0 2rem; }
+  .text-link { text-decoration:underline; text-underline-offset:0.2em; }
+  @media(max-width:700px) { .hero { padding:55px 0 35px; } }
+</style>

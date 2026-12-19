@@ -11,6 +11,7 @@ const essays = (await getCollection("essays")).sort(
 <BaseLayout title="Essays — Latent Form Theory">
   <main>
     <h1>Essays</h1>
+    <p>Original writings by <a href="/about" style="text-decoration:underline">Jason Deters</a>.</p>
 
     <section class="essay-grid">
       {essays.map((essay) => (
@@ -28,6 +29,7 @@ const essays = (await getCollection("essays")).sort(
               <h2>{essay.data.title}</h2>
 
               <p>{essay.data.description}</p>
+              <p class="essay-date"><time datetime={essay.data.date}>{essay.data.date}</time></p>
 
               <span class="read-more">Read Essay →</span>
             </div>

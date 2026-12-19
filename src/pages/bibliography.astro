@@ -1,0 +1,43 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getCollection } from "astro:content";
+const essays = (await getCollection("essays")).sort((a, b) => b.data.date.localeCompare(a.data.date));
+---
+<BaseLayout title="Bibliography &amp; Citations — Latent Form Theory" description="Bibliography of Jason Deters' Latent Form Theory volumes and essays, with recommended citation formats.">
+  <header class="hero">
+    <p class="eyebrow">Reference</p>
+    <h1>Bibliography &amp; Citations</h1>
+    <p class="lead">Works by <a class="text-link" href="/about">Jason Deters</a>.</p>
+  </header>
+  <section>
+    <h2>The trilogy</h2>
+    <ul>
+      <li><a class="text-link" href="/theory/volume-1/">Volume I — <em>Latent Form Theory: The Philosophy of Essential Subtraction</em></a>. Online text; book edition forthcoming. <a class="text-link" href="/book">Book information</a>.</li>
+      <li><a class="text-link" href="/theory/volume-2/">Volume II — <em>Modern Stratigraphy: Material Memory and the Organization of Earth</em></a>. Online text.</li>
+      <li><a class="text-link" href="/theory/volume-3/">Volume III — <em>The Disciplined Eye: Perception, Judgment, and the Ethics of Seeing</em></a>. Online text.</li>
+    </ul>
+    <p>These listings distinguish the online volumes from separately published book editions. Verified edition dates and ISBNs will be added as they become available.</p>
+  </section>
+  <section id="citation">
+    <h2>Suggested citations</h2>
+    <p>Use the following formats for the online theory overview. Cite individual volumes or essays by their specific titles and URLs where relevant. For an essay, use its displayed date; for an undated page, use the appropriate no-date format and access date where required.</p>
+    <h3>APA (7th edition)</h3>
+    <p>Deters, J. (n.d.). <em>Latent Form Theory.</em> https://www.latentformtheory.com/theory</p>
+    <h3>MLA (9th edition)</h3>
+    <p>Deters, Jason. <em>Latent Form Theory.</em> www.latentformtheory.com/theory. Accessed [date].</p>
+    <h3>Chicago (notes and bibliography)</h3>
+    <p>Deters, Jason. “Latent Form Theory.” Accessed [date]. https://www.latentformtheory.com/theory.</p>
+    <p>Book citations will be supplied once edition-specific publication details are verified.</p>
+  </section>
+  <section>
+    <h2>Essays</h2>
+    <ul>{essays.map((essay) => <li>Deters, Jason. <a class="text-link" href={`/essays/${essay.id}/`}>“{essay.data.title}.”</a> <time datetime={essay.data.date}>{essay.data.date}</time>.</li>)}</ul>
+  </section>
+  <p><a class="text-link" href="/academic">Academic and educational resources</a></p>
+</BaseLayout>
+<style>
+  .text-link { text-decoration:underline; text-underline-offset:0.2em; }
+  li { margin-bottom:1rem; }
+  p { overflow-wrap:anywhere; }
+  @media(max-width:700px) { .hero { padding:55px 0 35px; } }
+</style>
