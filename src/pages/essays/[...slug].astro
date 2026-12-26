@@ -13,7 +13,7 @@ export async function getStaticPaths() {
 const { essay } = Astro.props;
 const { Content } = await render(essay);
 const url = new URL(Astro.url.pathname.replace(/\/+$/, ""), Astro.site).href;
-const structuredData = [{ "@type": "Article", "@id": url + "#article", headline: essay.data.title, description: essay.data.description, datePublished: essay.data.date, author: { "@id": "https://www.latentformtheory.com/about#jason-deters", "@type": "Person", name: "Jason Deters", url: "https://www.latentformtheory.com/about" }, mainEntityOfPage: url }];
+const structuredData = [{ "@type": "Article", "@id": url + "#article", headline: essay.data.title, description: essay.data.description, datePublished: essay.data.date, author: { "@id": "https://latentformtheory.com/about#jason-deters", "@type": "Person", name: "Jason Deters", url: "https://latentformtheory.com/about" }, mainEntityOfPage: url }];
 ---
 
 <BaseLayout title={essay.data.title} description={essay.data.description} structuredData={structuredData}>

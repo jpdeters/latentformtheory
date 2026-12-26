@@ -10,9 +10,9 @@ const {
   image = "/LFT-banner.jpg"
 } = Astro.props;
 
-const siteUrl = Astro.site ?? new URL("https://www.latentformtheory.com");
+const siteUrl = Astro.site ?? new URL("https://latentformtheory.com");
 const canonicalURL = new URL(Astro.url.pathname.replace(/\/+$/, "") || "/", siteUrl);
-const person = {"@type":"Person","@id":"https://www.latentformtheory.com/about#jason-deters","name":"Jason Deters","url":"https://www.latentformtheory.com/about","jobTitle":"Artist, designer and author","description":"Originator of Latent Form Theory and founder of Axiom Atelier.","sameAs":["https://axiomatelier.com/artist/"],"image":"https://axiomatelier.com/images/jason-deters.jpg","worksFor":{"@id":"https://axiomatelier.com/#studio"}};
+const person = {"@type":"Person","@id":"https://latentformtheory.com/about#jason-deters","name":"Jason Deters","url":"https://latentformtheory.com/about","jobTitle":"Artist, designer and author","description":"Originator of Latent Form Theory and founder of Axiom Atelier.","sameAs":["https://axiomatelier.com/artist/"],"image":"https://axiomatelier.com/images/jason-deters.jpg","worksFor":{"@id":"https://axiomatelier.com/#studio"}};
 const graph = [person, ...(Astro.props.structuredData ?? [])];
 const structuredData = { "@context": "https://schema.org", "@graph": graph };
 

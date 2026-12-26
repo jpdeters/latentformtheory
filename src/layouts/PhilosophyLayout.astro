@@ -14,7 +14,7 @@ const {
   image = "/images/default-share-image.jpg"
 } = Astro.props;
 
-const siteUrl = Astro.site ?? new URL("https://www.latentformtheory.com");
+const siteUrl = Astro.site ?? new URL("https://latentformtheory.com");
 const canonicalURL = new URL(Astro.url.pathname.replace(/\/+$/, "") || "/", siteUrl);
 ---
 
