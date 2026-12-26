@@ -7,6 +7,6 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://www.latentformtheory.com',
   integrations: [sitemap({
-    filter: (page) => !['/theory-old', '/theory-old/', '/theorybackup', '/theorybackup/'].includes(page)
+    filter: (page) => !['/theory-old', '/theorybackup'].includes(new URL(page).pathname.replace(/\/+$/, ''))
   })]
 });
